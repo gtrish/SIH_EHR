@@ -186,7 +186,7 @@ def init_db():
     conn.commit()
     conn.close()
 
-
+init_db()
 # --------------------------------------------------------------------------
 # 3. HASH-CHAINING HELPERS (the "blockchain-inspired" tamper-evidence bit)
 # --------------------------------------------------------------------------
@@ -830,5 +830,5 @@ def health_check():
 
 
 if __name__ == "__main__":
-    init_db()
+    
     app.run(debug=True, host="0.0.0.0", port=5000)

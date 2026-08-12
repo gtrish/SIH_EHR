@@ -14,7 +14,7 @@ import type {
 } from '../types'
 
 // Set VITE_API_URL in a .env file if the backend isn't on localhost:5000.
-const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000'
+const BASE_URL = import.meta.env.VITE_API_URL || 'https://sih-ehr.onrender.com'
 
 const TOKEN_KEY = 'dhp_token'
 
